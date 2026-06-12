@@ -1,0 +1,61 @@
+# Base framework for building LLM applications
+langchain
+
+# Core abstractions and base interfaces for LangChain
+langchain-core
+
+# Third-party integrations (tools and components) for LangChain
+langchain-community
+
+# Library for building stateful, multi-actor applications with LLMs (agent workflows)
+langgraph
+
+# Provider-specific integrations for various LLM models
+langchain-openai
+langchain-google-genai
+langchain-groq
+langchain-mistralai
+langchain-huggingface
+
+# Utility for managing environment variables from a .env file
+python-dotenv
+
+# Efficient library for similarity search and clustering of dense vectors
+faiss-cpu
+chromadb
+
+# RAG Utilities
+langchain-text-splitters
+
+# Document Loaders
+pypdf
+python-docx
+pymupdf
+
+# BPE tokenizer used by OpenAI models for counting tokens
+tiktoken
+
+# Modern, fast web framework for building APIs with Python
+fastapi
+# ASGI server implementation to run FastAPI applications
+uvicorn
+# Standard library for making HTTP requests to external APIs
+requests
+
+# Machine Learning Utilities
+# Library for high-performance numerical operations and array processing
+numpy
+# Tools for data mining, data analysis, and machine learning (used here for similarity)
+scikit-learn
+
+#UI
+streamlit
+
+#parse HTML pages
+beautifulsoup4
+
+# Embeddings
+sentence-transformers
+
+# Research Paper Retrieval
+arxiv
